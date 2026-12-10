@@ -1,0 +1,12 @@
+{
+  "model": "claude-opus-5-5",
+  "overhaul_sessions_v9_to_v11_effort_max": {
+    "files": 2,
+    "input": 3330,
+    "cache_create": 7309780,
+    "cache_read": 336251479,
+    "output": 3416704,
+    "turns": 1593
+  },
+  "note": "Token counts cover the three overhaul passes (v9 3D hand/sleeve rig, v10 occlusion polish, v11 2x-supersampled per-pixel 3D z-buffer + contact solver). Initial v1-v8 build (~3 h 12 min across two passes) ran on an earlier VM before consolidation."
+}

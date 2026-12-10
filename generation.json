@@ -1,0 +1,34 @@
+{
+  "title": "The Ace of Stars",
+  "version": "v11",
+  "model": "claude-opus-5-5",
+  "effort": "xhigh (initial build v1-v8) -> max (hand/rig/z-buffer overhaul v9-v11)",
+  "hardware": "NVIDIA RTX PRO 6000 Blackwell (96 GB VRAM), 48 vCPUs, 176 GiB RAM",
+  "duration_seconds": 65.0,
+  "resolution": "1920x1080",
+  "fps": 24,
+  "frames": 1560,
+  "renderer": "Custom Python/PyTorch CUDA op-art + 2x-supersampled per-pixel 3D hand-card depth buffer (zbuf.py) + 3D skeletal cel hands (hand.py) + PyCairo cel layers + custom 3D looping card-staircase & Penrose engines + NumPy/SciPy procedural sound",
+  "external_assets": "none",
+  "engines_or_frameworks_used": "none (ffmpeg encoding only)",
+  "audio_lufs": -16.0,
+  "audio_lra_lu": 4.8,
+  "audio_true_peak_dbfs": -2.2,
+  "zcheck_0_to_28s": {
+    "frames_checked": 672,
+    "card_poses_checked": 14348,
+    "penetrations_over_0_75px": 0
+  },
+  "archival_master_bytes": 256408313,
+  "archival_master_sha256": "333ea05a17c2811c4f6a6f77d2a726945ba3e382e6080ee156c86126bc5b1414",
+  "share_mp4_bytes": 32196144,
+  "share_mp4_sha256": "27fb0f2e5bbc0e2ec446955ae595e9aaa27039caccecf05c9ff37ef895e51562",
+  "overhaul_tokens_v9_to_v11": {
+    "files": 2,
+    "input": 3330,
+    "cache_create": 7309780,
+    "cache_read": 336251479,
+    "output": 3416704,
+    "turns": 1593
+  }
+}
